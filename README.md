@@ -1,5 +1,7 @@
 # Mini Finance
 
+Live demo: coming soon
+
 **Mini Finance** is a **personal finance dashboard** built as a **static website** with HTML, CSS and JavaScript. There is no backend and no database, which makes it a good first project for practising Git workflows and for deploying a website on a Linux server, in the cloud and through a CI/CD pipeline.
 
 It is used as a hands-on project in Pravin Mishra's courses, including **DevOps for Beginners: Docker, K8s, AWS & Azure + 4 Projects**.
