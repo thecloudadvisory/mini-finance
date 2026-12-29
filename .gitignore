@@ -1,0 +1,8 @@
+# secrets
+.env
+
+# files of my computer
+.DS_Store
+
+# can be downloaded again
+node_modules/
